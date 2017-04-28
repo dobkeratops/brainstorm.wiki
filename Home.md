@@ -21,6 +21,9 @@ are these closely related? a programmer will think of their own ‘most obvious�
 - see: [shape analysis](https://en.wikipedia.org/wiki/Shape_analysis_(program_analysis))
     - could something like 'sourcecode thought-vectors' be computed?
     -traverse the AST, or the call-graph
+
+-  are the huge accumulated sourcebases we have a great resource for data-mining?
+
 
 - Revisions/Version Control - (see [gource](http://gource.io)) consider source code as evolving time-series,data? predict future from past state of a source base? 
 
@@ -94,6 +97,5 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
  (e.g: see constructors/destructors as a solution to init/cleanup code,   [Rust](https://en.wikipedia.org/wiki/Rust_(programming_language)) as a solution to null-pointer bugs,  'Option types' as a better solution to error checking..)
 
- ( - see the view that 'any need for comments is bad', although this might be an oversimplification)
-.. or are the huge accumulated sourcebases a great resource for data-mining?
+ - see the view that 'any need for comments is bad', although this might be an oversimplification
 
