@@ -44,7 +44,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 **Similarity to navigation tasks ?**
 
-- see '[document summarisers](https://en.wikipedia.org/wiki/Automatic_summarization)' [bag of words](https://en.wikipedia.org/wiki/Bag-of-words_model), '[sentiment analysis](Sentiment analysis)', 
+- see '[document summarisers](https://en.wikipedia.org/wiki/Automatic_summarization)' [bag of words](https://en.wikipedia.org/wiki/Bag-of-words_model), [sentiment analysis](Sentiment analysis), 
 
 - could approches like this help sourcecode navigation (are those just trivial to run on existing sourcecode documentation anyway).
 
