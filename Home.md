@@ -10,7 +10,7 @@ programmers problems:-
 are these closely related? a programmer will think of their own ‘most obvious’ name for a specific function (based on what it does) but it will almost never be exactly the same between two people.
 - collaboration issues: [the mythical man month](https://en.wikipedia.org/wiki/The_Mythical_Man-Month), 
 - the gap between a spec and an implementation.
-- team sizes, [Dunbar's_number] (https://en.wikipedia.org/wiki/Dunbar's_number) 
+- team sizes, [Dunbar's_number](https://en.wikipedia.org/wiki/Dunbar's_number) 
 
 - What here has been tried already, 
 - what is possible?
@@ -99,6 +99,9 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - Anything that saves energy is useful to the world (e.g. [delivery bots](http://www.telegraph.co.uk/technology/2016/07/05/delivery-robots-to-replace-takeaway-drivers-in-london-trial/) can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to [fuel savings](http://www.its.leeds.ac.uk/fileadmin/documents/research/MobilityEnergyFutures_-_SelfDrivingCars.pdf)..).
 
+
+**Symbolic vs NNs,**
+- see [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) [semantic networks/knowledge-graphs](https://en.wikipedia.org/wiki/Semantic_network) - are there intermediates between a natural-language-spec and source-code that would be a stepping stone to AGI. 
 
 **What are the potential savings from applying NN's to programming problems?**
 
