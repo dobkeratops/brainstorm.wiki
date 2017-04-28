@@ -88,11 +88,11 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 **What are the potential savings from applying NN's to programming problems?**
 
-- symbolic AI vs NNs, other progress with programming languages
+- symbolic AI vs NNs, other progress with programming languages.
 
-- are older languages a lost cause, and greater progress is possible by refining type-systems that allow programmers to encode requirements and specifications more precisely?
+- are older languages a lost cause; greater progress is possible by refining type-systems that allow programmers to encode requirements and specifications more precisely?
 
- (e.g: see constructors/destructors as a solution to init/cleanup code,   Rust as a solution to C++ pointer bugs,  'Option types' as a solution to error checking)
+ (e.g: see constructors/destructors as a solution to init/cleanup code,   [Rust](https://en.wikipedia.org/wiki/Rust_(programming_language)) as a solution to null-pointer bugs,  'Option types' as a better solution to error checking..)
 
  ( - see the view that 'any need for comments is bad', although this might be an oversimplification)
 .. or are the huge accumulated sourcebases a great resource for data-mining?
