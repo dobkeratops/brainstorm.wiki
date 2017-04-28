@@ -3,8 +3,9 @@
 Just some questions and ideas that were mentioned in an IRC discussion.
 
 programmers problems:-
-- ‘naming is hard’, - conflict over naming conventions
-- also navigation - searching source bases for similar functions,
+- ‘[naming is hard](http://hilton.org.uk/blog/why-naming-things-is-hard)’, 
+- conflict over [naming conventions](https://en.wikipedia.org/wiki/Naming_convention_(programming))
+- also [navigation](https://en.wikipedia.org/wiki/Category:Code_navigation_tools)- searching source bases for similar functions,
 are these closely related? a programmer will think of their own ‘most obvious’ name for a specific function (based on what it does) but it will almost never be exactly the same between two people.
 
 - What here has been tried already, 
@@ -21,6 +22,8 @@ are these closely related? a programmer will think of their own ‘most obvious�
 - Revisions/Version Control - (see [gource](http://gource.io)) consider source code as evolving time-series,data? predict future from past state of a source base? 
 
 - unit tests? sample input/output pairs?   functions and inverse functions? (encoder vs decoder?)
+
+- would it be best to use neural nets trained on source code as plain text, or on parsed [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)? (.. i.e. preprocessed with well defined symbolic rules, so the NN's don't have to retroactively figure these trivialities out)
 
 **‘naming' - Similarity to machine-translation?** 
 
@@ -31,6 +34,10 @@ are these closely related? a programmer will think of their own ‘most obvious�
 - Could source-code be analyzed (correlation between function names, variable names, function 'shapes' (AST?)) to train a neural net with intuition about each individual programmer's naming schemes, in order to translate between one and another.
 
 - Could source-code be made truly 'multi-lingual' (e.g. equally easy for english-speakers, mandarin speakers etc with no bias toward one region)
+
+** neural-net trained autocomplete? **
+
+- would this just yield very bad [cut and paste programming](https://en.wikipedia.org/wiki/Copy_and_paste_programming)
 
 **Similarity to navigation task?s**
 
