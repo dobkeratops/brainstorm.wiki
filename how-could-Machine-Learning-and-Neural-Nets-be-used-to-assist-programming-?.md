@@ -39,6 +39,10 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - would it be best to use neural nets trained on source code as plain text, or on parsed [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)? (.. i.e. preprocessed with well defined symbolic rules, so the NN's don't have to retroactively figure these trivialities out).
 
+** Data labelling: could existing source code be enhanced to train AI? **
+
+- could programmers studying or documenting existing sources do so in a manner that generates further training data for AI. see also 'example code'.
+
 **decompilers & reverse engineeing**
 
 - source code and compiled binaries: could nets be trained with source(net output) and compiled code (net input) to make better [decompilers](https://en.wikipedia.org/wiki/Decompiler) . See [software archeology] (https://en.wikipedia.org/wiki/Software_archaeology). Could such training assist inter-programming-language translation/transpiling .
@@ -90,7 +94,10 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - state of the art in code search? haskell type system: [hoogle](https://www.haskell.org/hoogle/) seems very useful, as does [haskell holes](https://wiki.haskell.org/GHC/Typed_holes).  also see other increasingly 'mathematical' approaches (proofs [ADGA](https://en.wikipedia.org/wiki/Agda_(programming_language)) .. [logic programming](https://en.wikipedia.org/wiki/Logic_programming)  attempts to combine logic-programming and functional-programming, e.g [shen](http://shenlanguage.org) )
 
-
+**Illustrating/visualizing**
+
+- [text to image synthesis using thought vectors](http://www.creativeai.net/posts/cM7SoPHeMZDSuiLxc/text-to-image-synthesis-using-thought-vectors) Imagine generating icons from common names held in source code. Are there ways to close the gap between text (taking mental effort to comprehend) and images (more instantly emotive). people recognise icons quicker than reading? could such renderings be done *specific to each programmers own 'mental map'? would this be any better than simply rendering flow charts/call graphs etc.
+
 **Is this a potentially useful use of machinelearning/AI?**
 
 - programmers know about their 'own problems',e.g. friction in collaborations, differences of opinion, naming..  
@@ -103,6 +110,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - Anything that saves energy is useful to the world (e.g. [delivery bots](http://www.telegraph.co.uk/technology/2016/07/05/delivery-robots-to-replace-takeaway-drivers-in-london-trial/) can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to [fuel savings](http://www.its.leeds.ac.uk/fileadmin/documents/research/MobilityEnergyFutures_-_SelfDrivingCars.pdf)..).
 
+- Is it just a waste of energy to use NN's for things humans can already do better.
 
 **Symbolic vs NNs,**
 - see [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language), [semantic networks/knowledge-graphs](https://en.wikipedia.org/wiki/Semantic_network) - are there intermediates between a natural-language-spec and source-code that would be a stepping stone to AGI. 
