@@ -86,6 +86,8 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - however in the 'big picture',perhaps programming is not 'so critical'. Whilst being considered 'difficult', there are probably enough human programmers in the world? Software has [massive economies of scale](https://en.wikipedia.org/wiki/Economies_of_scale)
 
+- see [moravecs paradox](https://en.wikipedia.org/wiki/Moravec%27s_paradox), where does programming sit here in terms of difficulty? An intellectually hard symbolic task; relies on huge 'common sense' e.g. contextual real-world information needed to interpret a spec.
+
  -  Is it still hard to get teams together due to competition/rivalry, rather than an actual shortage of programmers (e.g. many rivals with different ideas spread the programming bandwidth thinner, and it is still hard to find the people who can do something [first or best](https://techcrunch.com/2010/09/14/first-best/) ) ?
 
 - Anything that saves energy is useful to the world (e.g. [delivery bots](http://www.telegraph.co.uk/technology/2016/07/05/delivery-robots-to-replace-takeaway-drivers-in-london-trial/) can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to [fuel savings](http://www.its.leeds.ac.uk/fileadmin/documents/research/MobilityEnergyFutures_-_SelfDrivingCars.pdf)..).
