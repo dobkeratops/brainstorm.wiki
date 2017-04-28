@@ -18,6 +18,7 @@ are these closely related? a programmer will think of their own â€˜most obviousâ
 
 **Other links from the channel discussion**
 - [automated programming](https://blog.tomrochette.com/agi/automated-programming),[automated refactoring](https://blog.tomrochette.com/agi/automated-refactoring?),[constructing functions](https://blog.tomrochette.com/agi/constructing-functions), [seed ai](https://blog.tomrochette.com/agi/seed-ai)
+- [ai channel wiki](https://drive.google.com/drive/folders/0B6dprL_WFmlbfmZ5cFZKeXNFa3QyMVg4REdNUVhzX04zWkFFZEYtSTY4ckJiN2NwU1ZKdlU)
 
 **NN's work best with labelled data (input/output pairs), what suitable training data could be extracted from sourcecode?**
 
