@@ -11,17 +11,19 @@ What here has been tried already, what is possible?
 
 
 **NN's work best with labelled data (input/output pairs), what suitable training data could be extracted from sourcecode?**
- - see: word-vectors, thought-vectors
+
+- see: word-vectors, thought-vectors
 - see: shape analysis
     - could something like 'sourcecode thought-vectors' be computed?
     -traverse the AST, or the call-graph
 
 - Revisions/Version Control - (see: gource) consider source code as a time-series, predict future from past state of a source base? 
 
--unit tests? sample input/output pairs?   functions and inverse functions? (encoder vs decoder?)
+- unit tests? sample input/output pairs?   functions and inverse functions? (encoder vs decoder?)
 
-**‘naming' - Similarity to translation?**
- - each programmer has a different mental map that influences their own naming choices.
+**‘naming' - Similarity to translation?** 
+
+- each programmer has a different mental map that influences their own naming choices.
 
 Could source-code be analyzed (correlation between function names, variable names, function 'shapes' (AST?)) to build intuition about each programmer's naming schemes, in order to translate between one and another.
 
@@ -29,35 +31,45 @@ What here has been tried already, what is possible?
 
 **Similarity to navigation task?s**
 
-see 'document summarisers', 'sentiment analysis', extracting keywords from documents-
-could approches like this help sourcecode navigation (are those just trivial to run on existing sourcecode documentation anyway).
+- see 'document summarisers', 'sentiment analysis', extracting keywords from document
+
+- could approches like this help sourcecode navigation (are those just trivial to run on existing sourcecode documentation anyway).
 
 
 **Manually maintaining documentation and sourcecode is a potential source of error**
 
 - see the NN's that give meaningful textual descriptions of images:   Could an AI be trained to give meaningful summaries of what a peice of code does? (as such being an 'auto-documenter' , that is guaranteed to be in sync?)
-  - misleading comments are a hazard..
-  - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful insights.
+
+ - misleading comments are a hazard..
+
+ - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful insights.
 
 
 
 **Is machine learning even useful for programming?**
 
-machine learning/neural networks are allowing computers to do things that they have traditionally been incapable of, as such it is getting a lot of attention (covering fresh territory), however programming is *symbolic* and logical - perhaps the existing directions are sufficient (e.g. improvements in type systems).
+- machine learning/neural networks are allowing computers to do things that they have traditionally been incapable of, as such it is getting a lot of attention (covering fresh territory), 
+
+- however programming is *symbolic* and logical 
+
+- perhaps the existing directions are sufficient (e.g. improvements in type systems).
 
-see: symbolic AI vs statistical/data-driven AI ('the symbolists'.. 'f
+- see: symbolic AI vs statistical/data-driven AI ('the symbolists'.. ')
 
 
 **Is this a potentially useful use of machinelearning/AI?**
 
-programmers know about their 'own problems',e.g. friction in collaborations, differences of opinion, naming..  
-however in the 'big picture', perhaps programming is not 'so critical', whilst being 'difficult', there are probably enough human programmers in the world? it is still hard to get teams together due to competition/rivalry, rather than an actual shortage of programmers (e.g. many rivals with different ideas spread the programming bandwidth thinner) ?
+- programmers know about their 'own problems',e.g. friction in collaborations, differences of opinion, naming..  
+
+- however in the 'big picture',perhaps programming is not 'so critical', whilst being 'difficult', there are probably enough human programmers in the world? 
+
+ -  it is still hard to get teams together due to competition/rivalry, rather than an actual shortage of programmers (e.g. many rivals with different ideas spread the programming bandwidth thinner) ?
 
-Anything that saves energy is useful to the world (e.g. delivery bots can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to fuel savings..)
+- Anything that saves energy is useful to the world (e.g. delivery bots can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to fuel savings..)
 
 **What are the potential savings from applying NN's to programming problems?**
 
-symbolic AI vs NNs, other progress with programming languages
+- symbolic AI vs NNs, other progress with programming languages
 
 - are older languages a lost cause, and greater progress is possible by refining type-systems that allow programmers to encode requirements and specifications more precisely?
 
