@@ -1,6 +1,7 @@
 **Brainstorm - how could Machine-Learning/Neural Nets be used to assist programmers?**
 
 Just some questions and ideas that were mentioned in an IRC discussion.
+I don't personally think neural nets are a magic bullet for all problems, or that AGI is close. but some interesting & questions spring to mind.
 
 programmers problems:-
 - ‘[naming is hard](http://hilton.org.uk/blog/why-naming-things-is-hard)’, 
