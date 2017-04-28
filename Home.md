@@ -101,7 +101,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 
 **Symbolic vs NNs,**
-- see [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) [semantic networks/knowledge-graphs](https://en.wikipedia.org/wiki/Semantic_network) - are there intermediates between a natural-language-spec and source-code that would be a stepping stone to AGI. 
+- see [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language), [semantic networks/knowledge-graphs](https://en.wikipedia.org/wiki/Semantic_network) - are there intermediates between a natural-language-spec and source-code that would be a stepping stone to AGI. 
 
 **What are the potential savings from applying NN's to programming problems?**
 
