@@ -38,7 +38,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - Could source-code be made truly 'multi-lingual' (e.g. equally easy for english-speakers, mandarin speakers etc with no bias toward one region)
 
-** neural-net trained autocomplete? **
+**neural-net trained autocomplete?**
 
 - would this just yield very bad [cut and paste programming](https://en.wikipedia.org/wiki/Copy_and_paste_programming)
 
@@ -50,7 +50,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - could a document summariser style approach generally be used to give hints about what lies in a big source  directory tree? (see UI's where OS's try to give hints about a folder's content, e.g. contained image thumbnails)
 
-** documentation , comments **
+**documentation , comments**
 
 - see [need for comments](https://en.wikipedia.org/wiki/Comment_(computer_programming)#Need_for_comments)
 
@@ -61,7 +61,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
  - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful phrases instead of garbage. (like a sort of semi-automated [pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 
-** Is machine learning even useful for programming? **
+**Is machine learning even useful for programming?**
 
 - see [symbolic ai](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence),  [type systems](https://en.wikipedia.org/wiki/Type_system), 
 
