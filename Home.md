@@ -50,36 +50,38 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - could a document summariser style approach generally be used to give hints about what lies in a big source  directory tree? (see UI's where OS's try to give hints about a folder's content, e.g. contained image thumbnails)
 
-**Manually maintaining documentation and sourcecode is a potential source of error**
+** documentation , comments **
+
+- see [need for comments](https://en.wikipedia.org/wiki/Comment_(computer_programming)#Need_for_comments)
+
+- Manually maintaining documentation and sourcecode is a potential source of error - [problems with documentation](http://wiki.c2.com/?ProblemsWithDocumentation), similar hazard for comments.
 
 - see the NN's that give meaningful textual descriptions of images( image<->thought vectors) :  
 -  Could an AI be trained to give meaningful summaries of what a peice of code does? (as such being an 'auto-documenter' , that is guaranteed to be in sync?)
 
- - misleading comments are a hazard..
-
- - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful phrases instead of garbage.
+ - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful phrases instead of garbage. (like a sort of semi-automated [pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 
+** Is machine learning even useful for programming? **
 
-
-**Is machine learning even useful for programming?**
-
-- see [symbolic ai](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence),  [type systems](https://en.wikipedia.org/wiki/Type_system)
+- see [symbolic ai](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence),  [type systems](https://en.wikipedia.org/wiki/Type_system), 
 
 - machine learning/neural networks are allowing computers to do things that they have traditionally been incapable of, as such it is getting a lot of attention (covering fresh territory), 
 
 - however programming is *symbolic* and logical 
 
 - perhaps the existing directions are sufficient (e.g. improvements in type systems).
+
+- state of the art in code search? haskell type system: [hoogle](https://www.haskell.org/hoogle/) seems very useful, as does [haskell holes](https://wiki.haskell.org/GHC/Typed_holes)
 
 **Is this a potentially useful use of machinelearning/AI?**
 
 - programmers know about their 'own problems',e.g. friction in collaborations, differences of opinion, naming..  
 
-- however in the 'big picture',perhaps programming is not 'so critical', whilst being 'difficult', there are probably enough human programmers in the world? 
+- however in the 'big picture',perhaps programming is not 'so critical'. Whilst being considered 'difficult', there are probably enough human programmers in the world? Software has [massive economies of scale](https://en.wikipedia.org/wiki/Economies_of_scale)
 
- -  it is still hard to get teams together due to competition/rivalry, rather than an actual shortage of programmers (e.g. many rivals with different ideas spread the programming bandwidth thinner) ?
+ -  Is it still hard to get teams together due to competition/rivalry, rather than an actual shortage of programmers (e.g. many rivals with different ideas spread the programming bandwidth thinner, and it is still hard to find the people who can do something [first or best](https://techcrunch.com/2010/09/14/first-best/) ) ?
 
-- Anything that saves energy is useful to the world (e.g. delivery bots can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to fuel savings..)
+- Anything that saves energy is useful to the world (e.g. [delivery bots](http://www.telegraph.co.uk/technology/2016/07/05/delivery-robots-to-replace-takeaway-drivers-in-london-trial/) can save energy compared to bigger vehicles with human drivers, they can work slower at night , leading to [fuel savings](http://www.its.leeds.ac.uk/fileadmin/documents/research/MobilityEnergyFutures_-_SelfDrivingCars.pdf)..)
 
 **What are the potential savings from applying NN's to programming problems?**
 
