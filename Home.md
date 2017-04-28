@@ -1,6 +1,6 @@
 **Brainstorm - how could Machine-Learning/Neural Nets be used to assist programmers?**
 
-Just some ideas that were mentioned in an IRC discussion.
+Just some questions and ideas that were mentioned in an IRC discussion.
 
 programmers problems:-
 - ‘naming is hard’, - conflict over naming conventions
