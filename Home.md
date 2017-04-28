@@ -27,7 +27,9 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - Revisions/Version Control - (see [gource](http://gource.io)) consider source code as evolving time-series,data? predict future from past state of a source base? 
 
-- unit tests? sample input/output pairs?   functions and inverse functions? (encoder vs decoder?)
+- unit tests? sample input/output data pairs?   
+
+- [functions and inverse functions](http://stackoverflow.com/questions/13404208/in-pure-functional-languages-is-there-an-algorithm-to-get-the-inverse-function)? (encoder vs decoder?) 
 
 - would it be best to use neural nets trained on source code as plain text, or on parsed [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)? (.. i.e. preprocessed with well defined symbolic rules, so the NN's don't have to retroactively figure these trivialities out)
 
