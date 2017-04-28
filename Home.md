@@ -35,11 +35,12 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - would it be best to use neural nets trained on source code as plain text, or on parsed [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)? (.. i.e. preprocessed with well defined symbolic rules, so the NN's don't have to retroactively figure these trivialities out).
 
-**decompilers, reverse engineeing**
+**decompilers & reverse engineeing**
 
-- source code and compiled binaries, could nets be trained with source(net output) and compiled code (net input) to make better [decompilers](https://en.wikipedia.org/wiki/Decompiler). see [software archeology] (https://en.wikipedia.org/wiki/Software_archaeology). Could such training assist inter-programming-language translation/transpiling. 
+- source code and compiled binaries: could nets be trained with source(net output) and compiled code (net input) to make better [decompilers](https://en.wikipedia.org/wiki/Decompiler) . See [software archeology] (https://en.wikipedia.org/wiki/Software_archaeology). Could such training assist inter-programming-language translation/transpiling .
 
-**‘naming' - Similarity to machine-translation?** 
+
+**naming - Similarity to machine-translation?** 
 
 - see [machine translation](https://en.wikipedia.org/wiki/Machine_translation)
 
