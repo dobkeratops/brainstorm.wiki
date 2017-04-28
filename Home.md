@@ -12,12 +12,12 @@ What here has been tried already, what is possible?
 
 **NN's work best with labelled data (input/output pairs), what suitable training data could be extracted from sourcecode?**
 
-- see: word-vectors, thought-vectors
-- see: shape analysis
+- see: word-vectors, thought-vectors, [word embedding](https://en.wikipedia.org/wiki/Word_embedding)
+- see: [shape analysis](https://en.wikipedia.org/wiki/Shape_analysis_(program_analysis))
     - could something like 'sourcecode thought-vectors' be computed?
     -traverse the AST, or the call-graph
 
-- Revisions/Version Control - (see: gource) consider source code as a time-series, predict future from past state of a source base? 
+- Revisions/Version Control - (see [gource](http://gource.io)) consider source code as evolving time-series,data? predict future from past state of a source base? 
 
 - unit tests? sample input/output pairs?   functions and inverse functions? (encoder vs decoder?)
 
