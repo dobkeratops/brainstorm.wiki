@@ -16,6 +16,8 @@ are these closely related? a programmer will think of their own â€˜most obviousâ
 - what is possible?
 - obviously going from a [natural-language](https://en.wikipedia.org/wiki/Natural_language) spec to implementation is [AGI](https://en.wikipedia.org/wiki/Artificial_general_intelligence). there would be many practical smaller solutions between the present, and this long term goal (which may never be possible)
 
+**Other links from the channel discussion**
+- [automated programming](https://blog.tomrochette.com/agi/automated-programming),[automated refactoring](https://blog.tomrochette.com/agi/automated-refactoring?),[constructing functions](https://blog.tomrochette.com/agi/constructing-functions), [seed ai](https://blog.tomrochette.com/agi/seed-ai)
 
 **NN's work best with labelled data (input/output pairs), what suitable training data could be extracted from sourcecode?**
 
