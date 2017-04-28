@@ -33,9 +33,9 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - [functions and inverse functions](http://stackoverflow.com/questions/13404208/in-pure-functional-languages-is-there-an-algorithm-to-get-the-inverse-function)? (encoder vs decoder?) 
 
-- would it be best to use neural nets trained on source code as plain text, or on parsed [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)? (.. i.e. preprocessed with well defined symbolic rules, so the NN's don't have to retroactively figure these trivialities out)
+- would it be best to use neural nets trained on source code as plain text, or on parsed [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)? (.. i.e. preprocessed with well defined symbolic rules, so the NN's don't have to retroactively figure these trivialities out).
 
-** decompilers, reverse engineeing **
+**decompilers, reverse engineeing**
 
 - source code and compiled binaries, could nets be trained with source(net output) and compiled code (net input) to make better [decompilers](https://en.wikipedia.org/wiki/Decompiler). see [software archeology] (https://en.wikipedia.org/wiki/Software_archaeology). Could such training assist inter-programming-language translation/transpiling. 
 
