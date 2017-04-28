@@ -7,7 +7,8 @@ programmers problems:-
 - also navigation - searching source bases for similar functions,
 are these closely related? a programmer will think of their own ‘most obvious’ name for a specific function (based on what it does) but it will almost never be exactly the same between two people.
 
-What here has been tried already, what is possible?
+- What here has been tried already, 
+- what is possible?
 
 
 **NN's work best with labelled data (input/output pairs), what suitable training data could be extracted from sourcecode?**
@@ -21,41 +22,43 @@ What here has been tried already, what is possible?
 
 - unit tests? sample input/output pairs?   functions and inverse functions? (encoder vs decoder?)
 
-**‘naming' - Similarity to translation?** 
+**‘naming' - Similarity to machine-translation?** 
+
+- see [machine translation](https://en.wikipedia.org/wiki/Machine_translation)
 
 - each programmer has a different mental map that influences their own naming choices.
 
-Could source-code be analyzed (correlation between function names, variable names, function 'shapes' (AST?)) to build intuition about each programmer's naming schemes, in order to translate between one and another.
+- Could source-code be analyzed (correlation between function names, variable names, function 'shapes' (AST?)) to train a neural net with intuition about each individual programmer's naming schemes, in order to translate between one and another.
 
 - Could source-code be made truly 'multi-lingual' (e.g. equally easy for english-speakers, mandarin speakers etc with no bias toward one region)
 
 **Similarity to navigation task?s**
 
-- see 'document summarisers', 'sentiment analysis', extracting keywords from document
+- see '[document summarisers](https://en.wikipedia.org/wiki/Automatic_summarization)' [bag of words](https://en.wikipedia.org/wiki/Bag-of-words_model), '[sentiment analysis](Sentiment analysis)', 
 
 - could approches like this help sourcecode navigation (are those just trivial to run on existing sourcecode documentation anyway).
 
 
 **Manually maintaining documentation and sourcecode is a potential source of error**
 
-- see the NN's that give meaningful textual descriptions of images:   Could an AI be trained to give meaningful summaries of what a peice of code does? (as such being an 'auto-documenter' , that is guaranteed to be in sync?)
+- see the NN's that give meaningful textual descriptions of images( image<->thought vectors) :  
+-  Could an AI be trained to give meaningful summaries of what a peice of code does? (as such being an 'auto-documenter' , that is guaranteed to be in sync?)
 
  - misleading comments are a hazard..
 
- - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful insights.
+ - maybe a programmer could be encouraged to re-work variable names etc until such an auto-documenter produces useful phrases instead of garbage.
 
 
 
 **Is machine learning even useful for programming?**
 
+- see [symbolic ai](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence)  [type systems](https://en.wikipedia.org/wiki/Type_system)
+
 - machine learning/neural networks are allowing computers to do things that they have traditionally been incapable of, as such it is getting a lot of attention (covering fresh territory), 
 
 - however programming is *symbolic* and logical 
 
-- perhaps the existing directions are sufficient (e.g. improvements in type systems).
-
-- see: symbolic AI vs statistical/data-driven AI ('the symbolists'.. ')
-
+- perhaps the existing directions are sufficient (e.g. improvements in type systems).
 
 **Is this a potentially useful use of machinelearning/AI?**
 
