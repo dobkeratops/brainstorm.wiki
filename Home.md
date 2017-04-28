@@ -39,13 +39,14 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - would this just yield very bad [cut and paste programming](https://en.wikipedia.org/wiki/Copy_and_paste_programming)
 
-**Similarity to navigation task?s**
+**Similarity to navigation tasks ?**
 
 - see '[document summarisers](https://en.wikipedia.org/wiki/Automatic_summarization)' [bag of words](https://en.wikipedia.org/wiki/Bag-of-words_model), '[sentiment analysis](Sentiment analysis)', 
 
 - could approches like this help sourcecode navigation (are those just trivial to run on existing sourcecode documentation anyway).
 
-
+- could a document summariser style approach generally be used to give hints about what lies in a big source  directory tree? (see UI's where OS's try to give hints about a folder's content, e.g. contained image thumbnails)
+
 **Manually maintaining documentation and sourcecode is a potential source of error**
 
 - see the NN's that give meaningful textual descriptions of images( image<->thought vectors) :  
