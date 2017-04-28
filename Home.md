@@ -7,9 +7,12 @@ programmers problems:-
 - conflict over [naming conventions](https://en.wikipedia.org/wiki/Naming_convention_(programming))
 - also [navigation](https://en.wikipedia.org/wiki/Category:Code_navigation_tools)- searching source bases for similar functions,
 are these closely related? a programmer will think of their own ‘most obvious’ name for a specific function (based on what it does) but it will almost never be exactly the same between two people.
+- collaboration issues: [the mythical man month](https://en.wikipedia.org/wiki/The_Mythical_Man-Month), 
+- the gap between a spec and an implementation.
 
 - What here has been tried already, 
 - what is possible?
+- obviously going from a [natural-language](https://en.wikipedia.org/wiki/Natural_language) spec to implementation is [AGI](https://en.wikipedia.org/wiki/Artificial_general_intelligence). there would be many practical smaller solutions between the present, and this long term goal (which may never be possible)
 
 
 **NN's work best with labelled data (input/output pairs), what suitable training data could be extracted from sourcecode?**
