@@ -9,6 +9,7 @@ programmers problems:-
 are these closely related? a programmer will think of their own ‘most obvious’ name for a specific function (based on what it does) but it will almost never be exactly the same between two people.
 - collaboration issues: [the mythical man month](https://en.wikipedia.org/wiki/The_Mythical_Man-Month), 
 - the gap between a spec and an implementation.
+- team sizes, [Dunbar's_number] (https://en.wikipedia.org/wiki/Dunbar's_number) 
 
 - What here has been tried already, 
 - what is possible?
