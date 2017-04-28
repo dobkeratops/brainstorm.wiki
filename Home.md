@@ -52,7 +52,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 **Is machine learning even useful for programming?**
 
-- see [symbolic ai](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence)  [type systems](https://en.wikipedia.org/wiki/Type_system)
+- see [symbolic ai](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence),  [type systems](https://en.wikipedia.org/wiki/Type_system)
 
 - machine learning/neural networks are allowing computers to do things that they have traditionally been incapable of, as such it is getting a lot of attention (covering fresh territory), 
 
