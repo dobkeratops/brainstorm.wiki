@@ -77,7 +77,7 @@ are these closely related? a programmer will think of their own ‘most obvious�
 
 - perhaps the existing directions are sufficient (e.g. improvements in type systems).
 
-- state of the art in code search? haskell type system: [hoogle](https://www.haskell.org/hoogle/) seems very useful, as does [haskell holes](https://wiki.haskell.org/GHC/Typed_holes).
+- state of the art in code search? haskell type system: [hoogle](https://www.haskell.org/hoogle/) seems very useful, as does [haskell holes](https://wiki.haskell.org/GHC/Typed_holes).  also see other increasingly 'mathematical' approaches (proofs [ADGA](https://en.wikipedia.org/wiki/Agda_(programming_language)) .. [logic programming](https://en.wikipedia.org/wiki/Logic_programming)  attempts to combine logic-programming and functional-programming, e.g [shen](http://shenlanguage.org) )
 
 
 **Is this a potentially useful use of machinelearning/AI?**
